@@ -5,4 +5,4 @@ description: MAE 3230 Project
 technologies: TBD
 ---
 
-Coming soon.
+We are taking apart a weedwacker.
